@@ -9,7 +9,7 @@ missions and reports.
 - Everything is made up: the gear, its readings and the camera picture.
 - It all runs in your browser tab. Nothing you do is sent anywhere (only the map
   pictures come from the internet).
-- The tablet's battery lasts 8 hours. Reload the page to recharge it and start over.
+- The tablet's battery lasts an hour. Reload the page to recharge it and start over.
 
 Setting Undergrowth up for real: https://colepurbaugh.github.io/undergrowth-docs/
 
