@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- Undergrowth's logo: a sprout growing inside a U. The U is light on a dark
+       background and darker on a light one, so it shows in either. -->
+  <style>
+    .u { stroke: #ecf1ee; }
+    @media (prefers-color-scheme: light) { .u { stroke: #b9c6bf; } }
+  </style>
+  <path class="u" d="M112 80V272a144 144 0 0 0 288 0V80" fill="none" stroke-width="48" stroke-linecap="round"/>
+  <path d="M256 188V374" stroke="#52b874" stroke-width="32" stroke-linecap="round"/>
+  <path d="M256 200C196 198 152 150 144 72C204 74 250 106 256 200Z" fill="#5dc583"/>
+  <path d="M256 200C316 198 360 150 368 72C308 74 262 106 256 200Z" fill="#5dc583"/>
+</svg>
