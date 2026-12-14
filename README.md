@@ -2,8 +2,8 @@
 
 **Try it: https://colepurbaugh.github.io/undergrowth-demo/**
 
-A pretend tablet with Undergrowth on it, in your browser. Open Scenarios, unbox the
-gear of a small greenhouse, add each piece as a node, then make your own clusters,
+A pretend tablet with Undergrowth on it, in your browser. The gear of a small
+greenhouse is plugged in and waiting: add each piece as a node, then make your own clusters,
 missions and reports.
 
 - Everything is made up: the gear, its readings and the camera picture.
