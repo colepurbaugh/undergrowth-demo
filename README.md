@@ -4,7 +4,8 @@
 
 A pretend tablet with Undergrowth on it, in your browser. The gear of a small
 greenhouse is plugged in and waiting: add each piece as a node, then make your own clusters,
-missions and reports.
+missions and reports. The message icon in the tablet's top bar walks you through it, or skips
+to the finished greenhouse.
 
 - Everything is made up: the gear, its readings and the camera picture.
 - It all runs in your browser tab. Nothing you do is sent anywhere (only the map
